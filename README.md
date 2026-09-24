@@ -1,4 +1,4 @@
-# 🏥 SecondOpinion — Full-Stack Cardiology Second Opinion Platform
+# 🏥 Cardiocare-heart-clinic — Full-Stack Cardiology Second Opinion Platform
 
 Expert cardiac second opinions from verified cardiologists. A complete full-stack platform with real-time chat, AI-powered translation across 3 Indian languages, file sharing, WhatsApp notifications, and auto-escalation.
 
